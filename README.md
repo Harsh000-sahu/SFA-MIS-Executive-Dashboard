@@ -1,4 +1,4 @@
-# SFA-MIS-Executive-Dashboard# 📊 SFA (Sales Force Automation) MIS Reporting & Geo-Tag Audit Dashboard
+# SFA-MIS-Executive-Dashboard 📊 SFA (Sales Force Automation) MIS Reporting & Geo-Tag Audit Dashboard
 
 An automated **MS Excel MIS Reporting & Field Sales Audit Dashboard** designed to track daily sales representative activity, beat plan compliance, outlet coverage, and geo-tag verification across territories.
 
